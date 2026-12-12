@@ -1,3 +1,3 @@
 ## ORLEX QR kontrolü: sorun yok
 
-Kontrol: 2026-12-11 · 1385 sayfa · alan adı bitişine 259 gün
+Kontrol: 2026-12-12 · 1385 sayfa · alan adı bitişine 258 gün
